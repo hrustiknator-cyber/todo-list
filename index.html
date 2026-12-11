@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Список задач</h1>
+
+    <form id="form" class="add">
+      <input id="input" type="text" placeholder="Что нужно сделать?" maxlength="120" autocomplete="off">
+      <button type="submit">Добавить</button>
+    </form>
+
+    <div class="filters">
+      <button data-filter="all" class="active">Все</button>
+      <button data-filter="active">Активные</button>
+      <button data-filter="done">Выполненные</button>
+    </div>
+
+    <ul id="list" class="list"></ul>
+
+    <footer class="footer">
+      <span id="counter"></span>
+      <button id="clear" class="link">Удалить выполненные</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
